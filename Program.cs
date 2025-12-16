@@ -1,6 +1,6 @@
-﻿namespace AssetTracking;
+﻿namespace Task;
 
-using AssetTracking.UI;
+using Task.UI;
 
 class Program
 {
